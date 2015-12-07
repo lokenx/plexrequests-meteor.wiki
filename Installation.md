@@ -30,6 +30,8 @@ This will clone the project files into /opt/plexrequests
 
 * When Meteor has finished initializing, visit http://localhost:3000/admin and create the administrative ID. 
 
+# Running as a service with systyemd
+
 Plexrequests is easily run under systemd as a simple service under ubuntu and many other distributions:
 
 * Step 1: 
