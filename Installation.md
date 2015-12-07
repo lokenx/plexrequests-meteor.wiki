@@ -40,7 +40,7 @@ Create the 'plexrequests.service' file in /etc/systemd/system and copy the follo
 
     [Unit]
     Description=PlexRequest
-    DaemonAfter=network.target
+    After=network.target
     
     [Service]
     User=plex 
