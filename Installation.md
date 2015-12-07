@@ -35,24 +35,22 @@ Plexrequests is easily run under systemd as a simple service under ubuntu and ma
 * Step 1: 
 
 Create the 'plexrequests.service' file in /etc/systemd/system and copy the following text into it:
-`
-[Unit]
-Description=PlexRequest
-DaemonAfter=network.target
 
-[Service]
-User=plex 
-Type=simple
-WorkingDirectory=/opt/plexrequests
-ExecStart=/usr/local/bin/meteor
-KillMode=process
-Restart=always
-
-[Install]
-WantedBy=multi-user.target
-
-`
-
+    [Unit]
+    Description=PlexRequest
+    DaemonAfter=network.target
+    
+    [Service]
+    User=plex 
+    Type=simple
+    WorkingDirectory=/opt/plexrequests
+    ExecStart=/usr/local/bin/meteor
+    KillMode=process
+    Restart=always
+    
+    [Install]
+    WantedBy=multi-user.target
+    
 Notes: 
 
 * You may wish to edit the 'User=' entry to reflect which user will be running this daemon. 
