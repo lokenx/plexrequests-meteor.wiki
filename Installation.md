@@ -25,6 +25,7 @@ This will clone the project files into /opt/plexrequests
 * Change to the plexrequests directory and start meteor:
 
 `cd /opt/plexrequests`
+
 `meteor`
 
 * When Meteor has finished initializing, visit http://localhost:3000/admin and create the administrative ID. 
