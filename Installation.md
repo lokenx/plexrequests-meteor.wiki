@@ -1,4 +1,34 @@
-# Windows
+# Windows (Copied from [here](https://www.reddit.com/r/PleX/comments/41qxh9/a_fairly_comprehensive_guide_on_how_to_install/))
+
+1. Download git from [here](https://git-scm.com/downloads) and meteor from [here](https://install.meteor.com/windows). Windows might get pissy about git being smartscreen bla bla, just ignore that, as long as you got git from the official place. Also, meteor will ask if you want to make an account, don't do that.
+
+2. Restart your machine.
+
+3. From start, open up Git Gui
+
+4. [Click](http://i.imgur.com/AIttgXT.png) "Clone Existing Repository"
+
+5. For "Source Location", type in `https://github.com/lokenx/plexrequests-meteor.git`. For Target Directory, type in `C:/PlexRequests` or whereever you want plexrequests stored. It should look like [this](http://i.imgur.com/H0zItoh.png).
+
+6. Open up the `C:/PlexRequests` (or whereever you used earlier) folder in windows explorer. Right click on some blank space and click New > Text Document
+
+7. Title the new text document `PlexRequests.vbs`. Windows will say that if you change a file extension it might become unusable, just say yes.
+
+8. Right click on `PlexRequests.vbs` and paste in the contents of [this](http://pastebin.com/raw/ZDsbzh49) page.
+
+9. Go to File > Save. Click it.
+
+10. Right click on `PlexRequests.vbs` and click create shortcut. 
+
+11. Right click on the shortcut you just made and click `Cut`.
+
+12. Hit the `Windows Key` and `R`. It should open a dialog box, in that box type in `shell:startup` and hit enter.
+
+13. Paste that shortcut you just made in step 11.
+
+14. Open the shortcut you just made.
+
+15. In your browser, go to `localhost:3000` and finish the setup.
 
 # Mac OS X
 
