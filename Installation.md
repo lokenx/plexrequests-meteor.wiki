@@ -87,7 +87,7 @@ Create the 'plexrequests.service' file in /etc/systemd/system and copy the follo
 
 Follow the instructions here: https://github.com/4commerce-technologies-AG/meteor to clone meteor  
 
-When running the check for installed version, the script throws an error about curl and SSL. Add -k to each curl line  
+When running the check for installed version, the script throws an error about curl and SSL. Add -k to each curl line in `installationdir/meteor` 
 
 	`CHECK_TARBALL=$(curl -k --head --location --silent --insecure "$DEV_BUNDLE_URL_ROOT$TARBALL" --output /dev/null --write-out '%{http_code)}')`  
 
