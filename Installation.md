@@ -97,8 +97,8 @@ When running the check for installed version, the script throws an error about c
 
         `CHECK_TARBALL=$(curl -k --head --location --silent --insecure "$DEV_BUNDLE_URL_ROOT$TARBALL" --output /dev/null --write-out '%{http_code}')`  
 
-Afterwards, running `meteor --version` should work
-Create a symlink from your install directory/meteor to /usr/local/bin/meteor 
+Afterwards, running `meteor --version` should work.  
+Create a symlink from your install directory/meteor to `/usr/local/bin/meteor`.  
 PlexRequests requires Node-sass wrapped to work with meteor. Create plexrequests/packages/scss and clone `https://github.com/fourseven/meteor-scss.git` to the downloaded PlexRequests/packages/scss directory. Verify ownership.  
 Now run meteor in the plexrequests directory.
     
