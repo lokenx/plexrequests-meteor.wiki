@@ -83,16 +83,23 @@ Create the 'plexrequests.service' file in /etc/systemd/system and copy the follo
     [Install]
     WantedBy=multi-user.target
 
-# Raspberry PI
-Follow the instructions here: https://github.com/4commerce-technologies-AG/meteor to clone meteor
-When running the check for installed version, the script throws an error about curl and SSL. Add -k to each curl line
-	`CHECK_TARBALL=$(curl -k --head --location --silent --insecure "$DEV_BUNDLE_URL_ROOT$TARBALL" --output /dev/null --write-out '%{http_code)}')`
-        `curl -k --location -# "$DEV_BUNDLE_URL_ROOT$TARBALL" >"$SCRIPT_DIR/$TARBALL$`
-        `curl -k --location -# "$DEV_BUNDLE_URL_ROOT$TARBALL" | tar -xzf - -C "$BUNDLE_TMPDIR"`
-        `CHECK_TARBALL=$(curl -k --head --location --silent --insecure "$DEV_BUNDLE_URL_ROOT$TARBALL" --output /dev/null --write-out '%{http_code}')`
+# Raspberry PI  
+
+Follow the instructions here: https://github.com/4commerce-technologies-AG/meteor to clone meteor  
+
+When running the check for installed version, the script throws an error about curl and SSL. Add -k to each curl line  
+
+	`CHECK_TARBALL=$(curl -k --head --location --silent --insecure "$DEV_BUNDLE_URL_ROOT$TARBALL" --output /dev/null --write-out '%{http_code)}')`  
+
+        `curl -k --location -# "$DEV_BUNDLE_URL_ROOT$TARBALL" >"$SCRIPT_DIR/$TARBALL$`  
+
+        `curl -k --location -# "$DEV_BUNDLE_URL_ROOT$TARBALL" | tar -xzf - -C "$BUNDLE_TMPDIR"`  
+
+        `CHECK_TARBALL=$(curl -k --head --location --silent --insecure "$DEV_BUNDLE_URL_ROOT$TARBALL" --output /dev/null --write-out '%{http_code}')`  
+
 Afterwards, running `meteor --version` should work
 Create a symlink from your install directory/meteor to /usr/local/bin/meteor 
-PlexRequests requires Node-sass wrapped to work with meteor. Create plexrequests/packages/scss and clone https://github.com/fourseven/meteor-scss.git to the downloaded PlexRequests/packages/scss directory. Verify ownership.
+PlexRequests requires Node-sass wrapped to work with meteor. Create plexrequests/packages/scss and clone `https://github.com/fourseven/meteor-scss.git` to the downloaded PlexRequests/packages/scss directory. Verify ownership.  
 Now run meteor in the plexrequests directory.
     
 Notes: 
