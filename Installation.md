@@ -104,6 +104,7 @@ Now run meteor in the plexrequests directory.
     
 Notes: 
 
+* If you get Error Code 1 when trying to start MongoDB, see here: https://github.com/meteor/meteor/issues/4019#issuecomment-142520772 for a quick fix.
 * You may wish to edit the 'User=' entry to reflect which user will be running this daemon. 
 * The 'WorkingDirectory' entry should point to where you installed plexrequests. 
 * If meteor isn't installed to /usr/local/bin by default, change this location as well. Try running 'which meteor' from a bash prompt to find out where your instance of meteor lives.
