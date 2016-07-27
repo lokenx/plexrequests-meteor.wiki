@@ -34,6 +34,11 @@ Then you have to launch `meteor` with a custom `ROOT_URL`:
 $ ROOT_URL=http://127.0.0.1:3030/plexrequests meteor
 ```
 
-Voilà! You can now access Plex Requests at https://your.domain/plexrequests
+Voilà! You can now access Plex Requests at <https://your.domain/plexrequests>
 
 You *have* secured your server with [Let's Encrypt](https://letsencrypt.org/) right? I recommend the lightweight [letsencrypt.sh](https://github.com/lukas2511/letsencrypt.sh) script.
+
+- - -
+Reference:
+* <http://www.meteorpedia.com/read/nginx>
+* <https://www.digitalocean.com/community/tutorials/how-to-deploy-a-meteor-js-application-on-ubuntu-14-04-with-nginx>
