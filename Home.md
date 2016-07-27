@@ -6,6 +6,13 @@ Running on start-up
 
 # Advanced Configuration
 
-Changing port/sub-domain/sub-folder
+[[Reverse Proxy|reverse-proxy]]
+
+**Changing the port and/or base URL**
+
+Set the `ROOT_URL` variable when launching `meteor`:
+```console
+$ ROOT_URL=http://127.0.0.1:3030/plexrequests meteor
+```
 
 # Troubleshooting
