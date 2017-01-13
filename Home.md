@@ -7,7 +7,9 @@ Running on start-up
 # Advanced Configuration
 
 [[Reverse Proxy|reverse-proxy]]
-[[SystemD Configuration File||systemd]]
+
+[[SystemD Configuration File||systemd-startup]]
+
 [[FirewallD Configuration File]]
 
 **Changing the port and/or base URL**
