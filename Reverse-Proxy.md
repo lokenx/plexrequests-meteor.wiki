@@ -8,11 +8,11 @@ Here is an example configuration that uses a custom port and url base:
 server {
 
     # [...other configuration...]
-
-    location /plexrequests/ {
-        proxy_pass          http://127.0.0.1:3030;
-        proxy_set_header    X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header    X-Real-IP $remote_addr;
+  location /requests/ {
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_pass         http://127.0.0.1:3000;
         # For keepalive sessions and WebSockets:
         proxy_http_version  1.1;
         proxy_set_header    Upgrade $http_upgrade;
@@ -21,7 +21,7 @@ server {
         # On every application update the name of the CSS and JS files are
         # different, so they can be cached indefinitely. However, the root path
         # **must not** be cached!
-        if ($uri != '/plexrequests/') {
+        if ($uri != '/requests/') {
             expires 30d;
         }
     }
