@@ -10,7 +10,7 @@ Running on start-up
 
 **Changing the port and/or base URL**
 
-Set the `ROOT_URL` variable when launching `meteor`:
+Set the `ROOT_URL` variable - Test launching `meteor` via your local install directory /opt/plexrequests/
 ```console
 $ ROOT_URL=http://127.0.0.1:3030/plexrequests meteor
 ```
