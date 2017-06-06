@@ -39,7 +39,7 @@ Environment=ROOT_URL=http://localhost:3000/requests
 ```
 
 
-Voilà! You can now access Plex Requests at <https://your.domain/plexrequests>
+Voilà! You can now access Plex Requests at <https://your.domain/requests>
 
 You *have* secured your server with [Let's Encrypt](https://letsencrypt.org/) right? I recommend the lightweight [letsencrypt.sh](https://github.com/lukas2511/letsencrypt.sh) script.
 
