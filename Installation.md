@@ -34,9 +34,11 @@
 
 # Linux (Ubuntu, possibly others)
 
-* Install meteor: 
+* Install meteor (current or known tested 1.2.1 based on README): 
 
 `curl https://install.meteor.com/ | sh`
+
+`curl https://install.meteor.com/?release=1.2.1 | sh`
 
 * Install 'git' if it is not installed already:
 
